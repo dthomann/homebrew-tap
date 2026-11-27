@@ -1,6 +1,6 @@
 cask "macviewpro" do
-  version "1.1.1"
-  sha256 "9c4a76374accb9af78ae602cd079e3acbcf85a915c7636cfd28d34cf6e3fecf3"
+  version "1.1.2"
+  sha256 "8709c018594d16cf285a7eecf1949c04d471332c4e71435b7782e02d7ffa4c5b"
 
   url "https://github.com/dthomann/macviewpro/releases/download/v#{version}/MacViewPro-#{version}.dmg"
   name "MacViewPro"
